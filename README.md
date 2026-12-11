@@ -7,6 +7,7 @@ Implementación en lenguaje C del algoritmo de planificación de CPU **SRTF (Sho
 - `srtf.c`: Código fuente en C implementado con arreglos simples y cumplimiento estricto de las convenciones de desempate, cambio de contexto cero y CPU ociosa.
 - `.gitignore`: Exclusión de archivos binarios y ejecutables compilados.
 - `README.md`: Documentación de compilación, ejecución y evidencias validadas con los tres conjuntos de prueba.
+- `1.PNG`, `2.PNG`, `Captura.PNG`: Capturas de pantalla de la ejecución en Ubuntu Linux.
 
 ## Compilación y Ejecución
 
